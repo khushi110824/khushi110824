@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Khushi Bansal 👋
 
-<!--
-**khushi110824/khushi110824** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student  
+💻 Frontend & Web Developer  
+🌱 Currently learning Full Stack Development  
+🚀 Passionate about creating responsive and user-friendly websites  
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
+- JavaScript
+- React
+- PHP
+- Git & GitHub
+- C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🔹 AI Emotion Gesture  
+🔹 Online Food Court Website  
+🔹 Easy Servicing Platform  
+🔹 Hand Gesture Media Control Player  
+
+## Connect With Me
+- LinkedIn: linkedin.com/in/khushi-bansal-551393343
+- Email: your-khushibansal1128@gmail.com
