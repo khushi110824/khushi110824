@@ -22,4 +22,4 @@
 
 ## Connect With Me
 - LinkedIn: linkedin.com/in/khushi-bansal-551393343
-- Email: your-khushibansal1128@gmail.com
+- Email: khushibansal1128@gmail.com
